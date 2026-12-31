@@ -30,6 +30,10 @@ How to Run
 
 Download the project files, open them in MATLAB and run the main script.
 
+Project Results
+
+The simulation produces visual outputs showing how heat spreads across the 2D plate over time. The results help us observe how temperature distribution changes under different conditions.
+
 Project Type
 
 Academic Group Project
